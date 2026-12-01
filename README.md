@@ -1,2 +1,5 @@
-# build-a-fishing-crew
-Build A Fishing Crew (Roblox) - official codes and gide from DaGoat Studio
+# Build A Fishing Crew
+
+Official codes and guide site for the Roblox game Build A Fishing Crew, by DaGoat Studio.
+
+Live at https://arma101.github.io/build-a-fishing-crew/
